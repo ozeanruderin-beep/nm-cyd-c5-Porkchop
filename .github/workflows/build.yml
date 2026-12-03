@@ -27,7 +27,7 @@ jobs:
 
       - name: Build firmware
         run: |
-          pio run -e m5cardputer
+          pio run -e nm-cyd-c5
 
       - name: Upload firmware artifact
         uses: actions/upload-artifact@v4
